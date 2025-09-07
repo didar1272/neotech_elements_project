@@ -40,14 +40,14 @@ sds_chemical_inventory/
 
 1. **Copy the environment variables:**
     - In the root folder create a .env file and paste the following content.
-    # Database Configuration
-      POSTGRES_HOST=db
-      POSTGRES_PORT=5432
-      POSTGRES_DB=sds_inventory
-      POSTGRES_USER=postgres
+    ### Database Configuration
+      POSTGRES_HOST=db <br>
+      POSTGRES_PORT=5432 <br>
+      POSTGRES_DB=sds_inventory <br>
+      POSTGRES_USER=postgres <br>
       POSTGRES_PASSWORD=testpassword123
 
-      # Application Settings
+      ### Application Settings
       ENVIRONMENT=local
 
 2. **Run the application:**
